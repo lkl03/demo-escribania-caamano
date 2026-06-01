@@ -1,2 +1,7 @@
-# demo-escribania-caamano
-Demo web para Escribania Caamaño — diseñada por eterlab.
+# Escribania Caamaño
+
+Sitio web demo diseñado por [eterlab.](https://eterlab.co)
+
+## Editar
+
+Modificá `index.html` para personalizar el sitio.
